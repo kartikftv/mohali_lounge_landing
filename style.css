@@ -1,0 +1,37 @@
+@font-face {
+    font-family: "bigilla-bold";
+    src: url(/assets/fonts/Bigilla-Bold.otf) format(opentype);
+}
+
+
+.bigilla-bold {
+    font-family: "bigilla-bold";
+}
+
+
+@font-face {
+    font-family: "bigilla";
+    src: url(/assets/fonts/Bigilla.otf) format(opentype);
+}
+
+
+
+.bigilla-regular {
+    font-family: "bigilla";
+}
+
+@font-face {
+    font-family: "grotesk";
+    src: url(/assets/fonts/grotesk-thin.otf) format(opentype);
+}
+
+.grotesk {
+    font-family: "grotesk";
+}
+
+.gold-gradient {
+    background: var(--Gold-Gradient_Launch_1, linear-gradient(83deg, #B9AF81 -14.11%, #BAB082 35.91%, #D6CB98 51.92%, #9B8F58 69.38%, #998D55 126.59%));
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}

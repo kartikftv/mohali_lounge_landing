@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="/assets/images/favicon.ico" type="image/x-icon">
+    <title>Mohali Lounge</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/style.css">
+
+
+</head>
+
+<body>
+    <button id="allow-audio-btn" class="fixed  top-4 right-2 z-50 bg-black text-white px-4 py-2 rounded-md shadow-md">
+        🔊
+    </button>
+
+    <section id="1" class="min-h-screen bg-yellow-900"></section>
+    <section id="2" class="min-h-screen bg-red-400"></section>
+    <section id="3" class="">
+        <div class="bg-[url('/assets/images/location_bg.png')] bg-cover bg-center w-full  min-h-screen">
+            <div class="max-w-[1200px] w-full h-full mx-auto flex justify-between items-end min-h-[120vh] pb-[8em]">
+                <div class="flex flex-col items-end justify-start gap-4 h-[300px]">
+
+                    <h1 class="bigilla-bold gold-gradient text-[120px] ">WHEN </h1>
+                    <div class="text-white flex flex-col gap-2">
+                        <div class="flex gap-4 items-center">
+                            <img class="w-4 h-4" src="./assets/images/date.svg" alt="">
+                            <p class="text">Date: 22nd August, 2025</p>
+                        </div>
+                        <div class="flex gap-4 items-center">
+                            <img class="w-4 h-4" src="./assets/images/time.svg" alt="">
+                            <p>Time: 9.00PM onwards</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="flex flex-col items-center justify-start gap-4  h-[300px]">
+                    <h1 class="bigilla-bold gold-gradient text-[120px] ">WHERE?</h1>
+
+                    <div class="flex gap-4 text-white items-center  mr-auto">
+                        <img class="w-4 h-4" src="./assets/images/pin.svg" alt="">
+                        <p class="items-start">Time: 9.00PM onwards</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <section id="4" class="min-h-screen w-full relative">
+        <video id="bg-video" autoplay loop muted playsinline
+            class="absolute top-0 left-0 w-full h-full object-cover z-0 min-h-screen">
+            <source src="./assets/images/1_1.mp4" type="video/mp4">
+        </video>
+
+        <div
+            class="flex justify-between items-end mx-auto z-50 min-h-screen pb-[8em] text-white max-w-[1400px] h-[300px] relative">
+            <div class="w-1/2">
+                <p class="text-lg grotesk ">About</p>
+                <h1 class="leading-[0.8] text-[114px] bigilla-regular">
+                    The Event
+                </h1>
+            </div>
+            <div class="w-1/2">
+                <p class="text-white grotesk tracking-widest text-sm">F Lounge by FashionTV arrives in Mohali —
+                    redefining how
+                    the
+                    city unwinds.
+                    Launch
+                    night features the
+                    exclusive F Face of Mohali pageant, where beauty meets bold. One winner. One crown. Cash prize,
+                    luxury perks, and a place in Mohali’s fashion story. This is where the city's new social culture
+                    begins — with style, substance, and spotlight.</p>
+            </div>
+
+        </div>
+    </section>
+    <section id="5" class="w-full h-full min-h-screen">
+        <div class="bg-[url('/assets/images/location_bg.png')] bg-cover bg-center w-full  min-h-screen">
+            <div class="max-w-[1200px] w-full h-full mx-auto flex justify-between items-end min-h-[120vh] pb-[8em]">
+                <div class="flex flex-col items-end justify-start gap-4 h-[300px]">
+
+                    <h1 class="bigilla-bold gold-gradient text-[120px] ">WHEN </h1>
+                    <div class="text-white flex flex-col gap-2">
+                        <div class="flex gap-4 items-center">
+                            <img class="w-4 h-4" src="./assets/images/date.svg" alt="">
+                            <p class="text">Date: 22nd August, 2025</p>
+                        </div>
+                        <div class="flex gap-4 items-center">
+                            <img class="w-4 h-4" src="./assets/images/time.svg" alt="">
+                            <p>Time: 9.00PM onwards</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="flex flex-col items-center justify-start gap-4  h-[300px]">
+                    <h1 class="bigilla-bold gold-gradient text-[120px] ">WHERE?</h1>
+
+                    <div class="flex gap-4 text-white items-center  mr-auto">
+                        <img class="w-4 h-4" src="./assets/images/pin.svg" alt="">
+                        <p class="items-start">Time: 9.00PM onwards</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- footer -->
+    <section id="6" class="bg-[#0A0602] lg:h-[210px] md:h-[240px] h-fit md:py-12 py-[5em] relative z-10">
+
+        <!-- <img class="absolute  xl:left-8 xl:pt-3 max-w-full top-5 left-[-22px] md:top-5 lg:top-2 lg:w-[100px] xl:top-[unset] z-1"
+            src="./icons/diamond.svg" alt="" /> -->
+
+        <div
+            class="max-w-[1400px] flex  justify-between mx-auto items-ends sm:flex-row flex-col gap-7 lg:flex-row lg:gap-0 px-10 ">
+            <div class="flex flex-col gap-7">
+                <img class="w-[180px] h-full " src="./assets/images/footer_logo.svg" alt="" />
+                <div class="text-[#FFFFFF] text-sm flex gap-6 font-light flex-wrap">
+                    <div class="flex items-center gap-2">
+                        <!-- <img class="w-4 items-center" src="./assets/icons/call.svg" alt="" /> -->
+                        <a href="tel:+91%207873566666">+91 7873566666</a>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <!-- <img class="w-4 items-center" src="./assets/icons/mail.svg" alt="" /> -->
+                        <a href="mailto:business@ftv.ind.in">business@ftv.ind.in</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class=" flex flex-col flex-wrap gap-10 justify-center items-end">
+
+                <div class="flex lg:gap-8  gap-4">
+                    <a target='blank' href='https://www.facebook.com/fhospitalitybyftv.in'><img class="w-5 h-5"
+                            src="./assets/images/facebook.svg" alt="" /></a>
+                    <a target='blank' href='https://www.instagram.com/fhospitalitybyftv.in/'><img class="w-5 h-5"
+                            src="./assets/images/insta.svg" alt="" /></a>
+                    <a target='blank' href='https://x.com/FTVHospitality'><img class="w-5 h-5"
+                            src="./assets/images/x.svg" alt="" /></a>
+                    <a target='blank' href='https://www.linkedin.com/company/ftv-bar-india/'><img class="w-5 h-5"
+                            src="./assets/images/linkedin.svg" alt="" /></a>
+                    <a target='blank' href='https://www.youtube.com/@ftv'><img class="w-5 h-5"
+                            src="./assets/images/youtube.svg" alt="" /></a>
+                </div>
+                <p class="text-[#414141] text-xs lg:text-right text-center">Copyrights © 2025 FTV LICENSE All Right
+                    Reserved</p>
+            </div>
+        </div>
+
+    </section>
+    <audio id="bg-audio" src="./assets/images/sapphire.mp3" autoplay loop muted></audio>
+    <script>
+        const audio = document.getElementById('bg-audio');
+        const sections = document.querySelectorAll('section');
+        const allowBtn = document.getElementById('allow-audio-btn');
+
+        let hasInteracted = false;
+        let targetVolume = 0.1;
+
+        // Trigger audio on user permission
+        function enableAudio() {
+            if (!hasInteracted) {
+                audio.muted = false;
+                audio.volume = targetVolume;
+                audio.play().then(() => {
+                    hasInteracted = true;
+                }).catch((e) => {
+                    console.warn("Autoplay blocked:", e);
+                });
+            } else {
+                audio.muted = true
+            }
+        }
+
+        allowBtn.addEventListener('click', enableAudio);
+
+        // Adjust volume based on scroll section
+        function adjustVolume() {
+            if (!hasInteracted) return;
+
+            const windowHeight = window.innerHeight;
+            let activeIndex = 0;
+
+            sections.forEach((section, index) => {
+                const rect = section.getBoundingClientRect();
+                if (rect.top <= windowHeight / 2 && rect.bottom >= windowHeight / 2) {
+                    activeIndex = index;
+                }
+            });
+
+            switch (activeIndex) {
+                case 0: targetVolume = 0; break;
+                case 1: targetVolume = 0.1; break;
+                case 2: targetVolume = 0.3; break;
+                case 3: targetVolume = 1.0; break;
+                case 4: targetVolume = 0.2; break;
+                default: targetVolume = 0.1;
+            }
+        }
+
+        // Smooth fade effect
+        function fadeVolume() {
+            if (!audio.paused) {
+                const step = 0.01;
+                if (Math.abs(audio.volume - targetVolume) > step) {
+                    audio.volume += (targetVolume > audio.volume ? step : -step);
+                } else {
+                    audio.volume = targetVolume;
+                }
+            }
+            requestAnimationFrame(fadeVolume);
+        }
+
+        window.addEventListener('scroll', adjustVolume);
+        window.addEventListener('DOMContentLoaded', () => {
+            audio.volume = 0;
+            requestAnimationFrame(fadeVolume);
+        });
+    </script>
+
+</body>
+
+</html>
